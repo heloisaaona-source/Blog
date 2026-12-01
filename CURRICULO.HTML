@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Currículo">
+    <title>Currículo</title>
+    <style>
+        body{
+            background-color: lightblue;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        h2{
+            color: midnightblue;
+        }
+         header{
+            background-color: midnightblue;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+        .botao{
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: midnightblue;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            text-align: center;
+        }
+        .faixa{
+            position: sticky;
+            top: 10px;
+            background-color: midnightblue;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        .tamanho{
+            width: 270px;
+            height: 20px;
+            transition: 0.5s;
+        }
+        .tamanho:hover{
+            width: 290px;
+            height: 30px;
+        }
+        .cor{
+            background-color: midnightblue;
+            color: white;
+            padding: 15px;
+            border: none;
+            transition: 1s;
+        }
+        .cor:hover{
+            background-color: rgb(37, 37, 158);
+        }
+        .aumenta-diminui{
+            animation: aumentar 2s infinite;
+        }
+        @keyframes aumentar{
+            0%{transform: scale(1);}
+            50%{transform: scale(1.5);}
+            100%{transform: scale(1);}
+        }
+        p{
+            font-size: 20;
+            text-align: center;
+        }
+        img{
+            box-shadow: 0 3px 10px rgb(48, 48, 48);
+        }
+    </style>
+</head>
+<body>
+    <header class="faixa">
+        <div class="cor">
+            <h1><i>Meu Currículo</i></h1>
+        </div>
+    </header>
+    <h2 style="text-align: center;">Conhecimentos, habilidades e objetivos🩵</h2>
+    <p style="text-align: center;">Meu nome é Helô e atualmente estou cursando o 2º ano do Ensino Médio.<br>
+    Nesta fase da minha vida, estou aprendendo coisas novas, descobrindo meus interesses e pensando nas possibilidades para o meu futuro profissional.
+<br><br>
+Também faço um curso de inglês na Fisk, pois acredito que aprender outro idioma pode abrir portas e proporcionar novas oportunidades. Além do curso do SENAI.<br> 
+Quero continuar desenvolvendo meus conhecimentos e adquirindo habilidades que contribuam para minha formação pessoal e profissional.
+<br><br>
+Entre minhas habilidades, destaco a criatividade e o desenho.<br>
+Gosto de atividades que me permitem imaginar, criar e expressar minhas ideias.<br>
+Além disso, pratico balé, uma atividade que faz parte da minha rotina e me proporciona experiências de aprendizado.</p>
+<br><br>
+    <h2 style="text-align: center;">Meu objetivo profissional🩵</h2>
+    <p style="text-align: center;">Uma das minhas maiores aspirações profissionais é me tornar dubladora.<br>
+    Tenho interesse nessa área porque ela envolve interpretação, criatividade e a possibilidade de dar voz e personalidade a diferentes personagens.
+<br><br>
+Sei que alcançar esse objetivo exige dedicação, estudo e prática.<br>
+Por isso, pretendo continuar aprendendo e buscando oportunidades para desenvolver minhas habilidades.</p>
+<br><br>
+    <div style="text-align: center;">
+        <h2 class="deslocar">Meus objetivos🩵</h2>
+        🔵Concluir o Ensino Médio.<br>
+        🔵Ingressar em uma faculdade ou formação relacionada aos meus interesses.<br>
+        🔵Aprimorar meus conhecimentos em inglês.<br>
+        🔵Desenvolver minhas habilidades artísticas.<br>
+        🔵Buscar oportunidades para trabalhar com dublagem.
+    </div>
+    <p class="aumenta-diminui" style="text-align: center;">Quero construir meu caminho profissional com dedicação, mantendo a criatividade e a vontade de aprender como partes importantes da minha trajetória.</p>
+    <br><br>
+    <div class="rotate" style="text-align: center;">  
+    <img style="border-radius: 20px; border: 4px solid midnightblue;" src="fisk upper (1).png" width="500">
+    </div>
+    <section class="botao">
+        <footer class="tamanho">
+            <a style="color: white;" href="INDEX.HTML">Página Inicial    |    </a>
+            <a style="color: white;" href="HOBBY.HTML">Hobby    |    </a>
+            <a style="color: white;" href="CULINARIA.HTML">Culinária    |    </a>
+            <a style="color: white;" href="PLANOS.HTML">Planos</a>
+        </footer>
+    </section>
+</body>
+</html>
